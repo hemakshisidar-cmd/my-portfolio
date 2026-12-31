@@ -1,0 +1,178 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Personal Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Header and Navigation -->
+    <header id="home">
+        <div class="profile-name">
+            Hemakshi
+            <p>Web Developer</p>
+        </div>
+
+        <nav>
+            <a href="#about">About Me</a>
+            <a href="#projects">Project Details</a>
+            <a href="#skills">Skills</a>
+            <a href="#recommendations">Recommendations</a>
+        </nav>
+    </header>
+
+    <!-- About Me Section -->
+    <section id="about" class="about-section">
+        <div class="profile-image">
+            <img
+                src="profile.jpeg"
+                alt="Profile portrait">
+        </div>
+
+        <div class="about-content">
+            <h1>Hello, I'm Hemakshi!</h1>
+            <h3>Welcome to My Portfolio</h3>
+            <p>
+                I am a passionate and dedicated aspiring web developer
+                interested in creating modern, responsive, and
+                user-friendly websites. I enjoy learning new technologies,
+                solving problems, and turning creative ideas into
+                practical digital experiences. My goal is to continuously
+                improve my programming skills and build meaningful
+                projects that make a positive difference.
+            </p>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills">
+        <h2>My Skills</h2>
+
+        <div class="skills-container">
+
+            <div class="skill-card">
+                <div class="skill-logo html-logo">5</div>
+                <h3>HTML5</h3>
+                <p>Creating structured and accessible web pages.</p>
+            </div>
+
+            <div class="skill-card">
+                <div class="skill-logo css-logo">3</div>
+                <h3>CSS3</h3>
+                <p>Designing attractive and responsive layouts.</p>
+            </div>
+
+            <div class="skill-card">
+                <div class="skill-logo js-logo">JS</div>
+                <h3>JavaScript</h3>
+                <p>Adding interactivity and dynamic functionality.</p>
+            </div>
+
+            <div class="skill-card">
+                <div class="skill-logo python-logo">Py</div>
+                <h3>Python</h3>
+                <p>Writing programs and solving logical problems.</p>
+            </div>
+
+            <div class="skill-card">
+                <div class="skill-logo git-logo">Git</div>
+                <h3>Git & GitHub</h3>
+                <p>Managing code and tracking project changes.</p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects">
+        <h2>My Projects</h2>
+
+        <div class="projects-container">
+
+            <div class="project-card">
+                <h3>Personal Portfolio Website</h3>
+                <p>
+                    Designed and developed a responsive personal portfolio
+                    using HTML, CSS, and JavaScript to showcase my skills,
+                    projects, and professional profile.
+                </p>
+            </div>
+
+            <div class="project-card">
+                <h3>Online Weather Dashboard</h3>
+                <p>
+                    Created a weather dashboard interface that displays
+                    weather information in a clear and user-friendly
+                    format with interactive design elements.
+                </p>
+            </div>
+
+            <div class="project-card">
+                <h3>Student Task Manager</h3>
+                <p>
+                    Developed a task management application that helps
+                    students organize their daily activities, track
+                    assignments, and manage their schedules.
+                </p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Recommendations Section -->
+    <section id="recommendations">
+        <h2>Recommendations</h2>
+
+        <div id="recommendation-list" class="recommendations-container">
+
+            <div class="recommendation-card">
+                "A dedicated learner who consistently shows creativity
+                and enthusiasm while working on web development projects."
+            </div>
+
+            <div class="recommendation-card">
+                "Demonstrates excellent problem-solving abilities and
+                a strong interest in learning modern technologies."
+            </div>
+
+            <div class="recommendation-card">
+                "A responsible and hardworking individual who pays
+                attention to detail and enjoys collaborating with others."
+            </div>
+
+        </div>
+
+        <h3 class="form-heading">Add a New Recommendation</h3>
+
+        <form id="recommendation-form">
+            <label for="visitor-name">Your Name (optional)</label>
+            <input
+                type="text"
+                id="visitor-name"
+                placeholder="Enter your name">
+
+            <label for="new-recommendation">Your Recommendation</label>
+            <textarea
+                id="new-recommendation"
+                placeholder="Write your recommendation here..."
+                required></textarea>
+
+            <button type="submit">Submit Recommendation</button>
+        </form>
+    </section>
+
+    <!-- Home Icon -->
+    <a href="#home" class="home-icon" aria-label="Go to top">
+        &#8962;
+    </a>
+
+    <footer>
+        <p>&copy; 2026 Your Name | Personal Portfolio</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
